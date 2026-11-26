@@ -1,0 +1,26 @@
+{
+  "release": "0.1.0-research",
+  "id": "twm-hu1-f11",
+  "original_archive": "TWM_HU1_F11_COMPLETE_2026-11-01.zip",
+  "original_archive_sha256": "bb2802158ab424f21a7e03ff1727bd7d3b75a0e7710b78ee0f3491a6f1f418c1",
+  "native_directory": "research/TWM_HU1_F11",
+  "commands": {
+    "check": [
+      "test_hu1_f11.py"
+    ],
+    "demo": [
+      "test_hu1_f11.py"
+    ]
+  },
+  "current_check": {
+    "name": "hu1",
+    "exit_code": 1,
+    "seconds": 6.96,
+    "command": [
+      "python",
+      "test_hu1_f11.py"
+    ]
+  },
+  "historical_status": "Negative diagnostic experiment",
+  "source_licenses": []
+}

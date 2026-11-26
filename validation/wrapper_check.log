@@ -1,0 +1,30 @@
+Working directory: /tmp/twm-research-hg9iom4n/research/TWM_HU1_F11
+Command: ['/opt/pyvenv/bin/python', 'test_hu1_f11.py']
+Traceback (most recent call last):
+  File "/tmp/twm-research-hg9iom4n/research/TWM_HU1_F11/test_hu1_f11.py", line 75, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/tmp/twm-research-hg9iom4n/research/TWM_HU1_F11/test_hu1_f11.py", line 40, in main
+    np.testing.assert_allclose(sc[name].numpy(),original[key],rtol=1e-6,atol=1e-6)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-06, atol=1e-06
+
+Mismatched elements: 11 / 5120 (0.215%)
+Max absolute difference among violations: 1.9073486e-06
+Max relative difference among violations: 0.00280269
+ ACTUAL: array([[[ -0.122304,   2.92802 ,  -1.632888, ...,  -7.62967 ,
+          -5.525996,  -2.951575],
+        [  0.998828,   3.522119,  -2.111689, ...,  -5.088347,...
+ DESIRED: array([[[ -0.122305,   2.92802 ,  -1.632889, ...,  -7.629669,
+          -5.525997,  -2.951574],
+        [  0.998828,   3.522119,  -2.11169 , ...,  -5.088346,...

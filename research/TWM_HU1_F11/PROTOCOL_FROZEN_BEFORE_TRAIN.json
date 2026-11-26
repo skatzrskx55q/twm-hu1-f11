@@ -1,0 +1,113 @@
+{
+  "data": {
+    "dev": {
+      "base": 432000000,
+      "coeff": "TRAIN",
+      "count": 160,
+      "graphs": [
+        "ring",
+        "hub",
+        "chain"
+      ]
+    },
+    "exam": {
+      "base": 433000000,
+      "coeff": "HELDOUT",
+      "count": 160,
+      "graphs": [
+        "ladder",
+        "triadbridge"
+      ]
+    },
+    "train": {
+      "base": 431000000,
+      "coeff": "TRAIN",
+      "count": 480,
+      "graphs": [
+        "ring",
+        "hub",
+        "chain"
+      ]
+    }
+  },
+  "date": "2026-11-01",
+  "evaluation": {
+    "F10_probe_active_mode": true,
+    "comparison": [
+      "F9-PAIR frozen",
+      "independent",
+      "cross_mask"
+    ],
+    "invalid_numeric_stop": true,
+    "known_mode": true,
+    "no_oracle_inference": true,
+    "no_programmatic_legality_filter": true
+  },
+  "gate": {
+    "H90_ood_gain_at_least": 1,
+    "minimum_active_gain_pp_over_both": 4,
+    "minimum_known_mode_gain_pp_over_both": 4,
+    "no_familiar_H4_regression": true
+  },
+  "holdout_rule": "All EXAM code paths gated on checkpoint completion; no training after EXAM is unlocked. DEV checkpoint selection only; do not tune after exam.",
+  "limitations": [
+    "Two predefined high/low synthetic regimes",
+    "Four generated proposals with typed deltas",
+    "Attention compares candidates; does not invent causal laws",
+    "Known-mode is upper-bound, not deployed inference"
+  ],
+  "main_hypothesis": "Learned cross-mask comparisons of all 16 whole-state alternatives improve known-mechanism exact state / autonomous rollout vs equally trained independent per-mask residual, without adding causal handlers.",
+  "parent_f10": {
+    "821": 751,
+    "823": 753
+  },
+  "parent_f9": {
+    "821": 641,
+    "823": 643
+  },
+  "parent_sha256": "effc2226bd13e615c3a4a52926ddcba0d2f17ec12ea90ba0fe19e60c43b26b48",
+  "rollout": {
+    "H": [
+      1,
+      4,
+      16,
+      90
+    ],
+    "base": 434000000,
+    "familiar_per_seed": 2,
+    "ood_per_seed": 4,
+    "policies": [
+      "low",
+      "high"
+    ],
+    "scrambled_per_seed": 2
+  },
+  "seeds": [
+    821,
+    823
+  ],
+  "source": "unmodified F10 zip with nested F9/F8/F7/F0 and historical NC3 lineage",
+  "stage": "H-U1-F11",
+  "status": "FROZEN_BEFORE_TRAIN_AND_EXAM",
+  "training": {
+    "arms": [
+      "independent",
+      "cross_mask"
+    ],
+    "batch": 64,
+    "clip": 2,
+    "dev_steps": [
+      60,
+      120,
+      200,
+      300
+    ],
+    "lr": 0.0008,
+    "pair_margin": 0.5,
+    "pair_weight": 0.35,
+    "residual_anchor": 0.02,
+    "same_loss": true,
+    "steps": 300,
+    "weight_decay": 1e-05
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "seed": 20261101,
+  "resamples": 2500,
+  "unit": "world pair (two true regimes)",
+  "comparison": "vs frozen F9-PAIR",
+  "results": {
+    "independent-known": {
+      "diff_pp": 2.34375,
+      "posthoc_bootstrap_95_pp": [
+        -0.625,
+        5.0
+      ],
+      "discordant_win": 46,
+      "discordant_lose": 32
+    },
+    "cross_mask-known": {
+      "diff_pp": -0.3125,
+      "posthoc_bootstrap_95_pp": [
+        -3.5937499999999996,
+        2.8125
+      ],
+      "discordant_win": 47,
+      "discordant_lose": 48
+    },
+    "independent-active": {
+      "diff_pp": 1.09375,
+      "posthoc_bootstrap_95_pp": [
+        -0.625,
+        2.8125
+      ],
+      "discordant_win": 21,
+      "discordant_lose": 14
+    },
+    "cross_mask-active": {
+      "diff_pp": -1.5625,
+      "posthoc_bootstrap_95_pp": [
+        -3.6757812499999996,
+        0.46875
+      ],
+      "discordant_win": 18,
+      "discordant_lose": 28
+    }
+  },
+  "warning": "Calculated after exam; not used for checkpoint selection"
+}

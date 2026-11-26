@@ -1,0 +1,9 @@
+{
+  "name": "hu1",
+  "exit_code": 1,
+  "seconds": 6.96,
+  "command": [
+    "python",
+    "test_hu1_f11.py"
+  ]
+}

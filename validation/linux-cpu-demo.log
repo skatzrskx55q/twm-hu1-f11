@@ -1,0 +1,3 @@
+Working directory: <temporary-tree>/research/TWM_HU1_F11
+Command: ['<python-env>/bin/python', 'test_hu1_f11.py']
+PASS: manifest, archive parent, checkpoints, 16-mask permutation, EXAM regeneration, oracle-free scorer, and optional H90 rollout replay

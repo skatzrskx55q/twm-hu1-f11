@@ -1,0 +1,252 @@
+{
+  "stage": "H-U1-F11",
+  "status": "COMPLETED_NEGATIVE_SYSTEM_EXPERIMENT",
+  "decision": "REJECT; NC3 remains baseline",
+  "parent_sha256": "effc2226bd13e615c3a4a52926ddcba0d2f17ec12ea90ba0fe19e60c43b26b48",
+  "protocol_sha256": "b56c5fd3b4e2b8ead65f418bfebdd6635e516f417eb3e57172b891638063b6dd",
+  "TRAIN_worlds_per_seed": 480,
+  "DEV_worlds_per_seed": 160,
+  "EXAM_worlds_per_seed": 160,
+  "EXAM_total_worlds": 320,
+  "EXAM_total_queries": 640,
+  "aliased_gold_state_queries": 1,
+  "learned_params": {
+    "independent": 12162,
+    "cross_mask": 28930
+  },
+  "known_mode": {
+    "F9-PAIR": {
+      "correct": 339,
+      "legal_wrong": 237,
+      "invalid_wrong": 64,
+      "top3": 548
+    },
+    "independent": {
+      "correct": 354,
+      "legal_wrong": 228,
+      "invalid_wrong": 58,
+      "top3": 555
+    },
+    "cross_mask": {
+      "correct": 337,
+      "legal_wrong": 240,
+      "invalid_wrong": 63,
+      "top3": 548
+    }
+  },
+  "active_mode_from_F10_probe": {
+    "F9-PAIR": {
+      "correct": 287,
+      "legal_wrong": 300,
+      "invalid": 53
+    },
+    "independent": {
+      "correct": 294,
+      "legal_wrong": 300,
+      "invalid": 46
+    },
+    "cross_mask": {
+      "correct": 277,
+      "legal_wrong": 310,
+      "invalid": 53
+    }
+  },
+  "closed_loop": {
+    "ood": {
+      "F9-PAIR": {
+        "n": 16,
+        "H1": 4,
+        "H4": 1,
+        "H16": 0,
+        "H90": 0,
+        "stops": 16
+      },
+      "independent": {
+        "n": 16,
+        "H1": 5,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 16
+      },
+      "cross_mask": {
+        "n": 16,
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 16
+      },
+      "F9-PAIR_known": {
+        "n": 16,
+        "H1": 4,
+        "H4": 1,
+        "H16": 0,
+        "H90": 0,
+        "stops": 16
+      },
+      "independent_known": {
+        "n": 16,
+        "H1": 6,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 16
+      },
+      "cross_mask_known": {
+        "n": 16,
+        "H1": 4,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 16
+      }
+    },
+    "familiar": {
+      "F9-PAIR": {
+        "n": 8,
+        "H1": 6,
+        "H4": 3,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "independent": {
+        "n": 8,
+        "H1": 6,
+        "H4": 3,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "cross_mask": {
+        "n": 8,
+        "H1": 8,
+        "H4": 4,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "F9-PAIR_known": {
+        "n": 8,
+        "H1": 8,
+        "H4": 4,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "independent_known": {
+        "n": 8,
+        "H1": 7,
+        "H4": 4,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "cross_mask_known": {
+        "n": 8,
+        "H1": 8,
+        "H4": 4,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      }
+    },
+    "scrambled": {
+      "F9-PAIR": {
+        "n": 8,
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "independent": {
+        "n": 8,
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "cross_mask": {
+        "n": 8,
+        "H1": 2,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "F9-PAIR_known": {
+        "n": 8,
+        "H1": 5,
+        "H4": 1,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "independent_known": {
+        "n": 8,
+        "H1": 3,
+        "H4": 1,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      },
+      "cross_mask_known": {
+        "n": 8,
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "stops": 8
+      }
+    }
+  },
+  "posthoc_bootstrap": {
+    "independent-known": {
+      "diff_pp": 2.34375,
+      "posthoc_bootstrap_95_pp": [
+        -0.625,
+        5.0
+      ],
+      "discordant_win": 46,
+      "discordant_lose": 32
+    },
+    "cross_mask-known": {
+      "diff_pp": -0.3125,
+      "posthoc_bootstrap_95_pp": [
+        -3.5937499999999996,
+        2.8125
+      ],
+      "discordant_win": 47,
+      "discordant_lose": 48
+    },
+    "independent-active": {
+      "diff_pp": 1.09375,
+      "posthoc_bootstrap_95_pp": [
+        -0.625,
+        2.8125
+      ],
+      "discordant_win": 21,
+      "discordant_lose": 14
+    },
+    "cross_mask-active": {
+      "diff_pp": -1.5625,
+      "posthoc_bootstrap_95_pp": [
+        -3.6757812499999996,
+        0.46875
+      ],
+      "discordant_win": 18,
+      "discordant_lose": 28
+    }
+  },
+  "parent_status": "F10 frozen; F9-PAIR frozen scores; NC3 never changed",
+  "limitations": [
+    "Four pretyped proposal slots; predefined high/low synthetic causal regimes",
+    "EXAM OOD not historical NC3 protocol",
+    "No evidence of transfer to unknown causal laws",
+    "Model comparison not parameter-count matched; interpretation limited",
+    "All H90 failed; no version promotion"
+  ]
+}
